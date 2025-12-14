@@ -1,0 +1,89 @@
+/* container that gives breathing room on the page */
+.coming-card-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 48px 16px;
+  background: transparent;
+}
+
+/* main card */
+.coming-card {
+  background-color: #2e1f1a;
+  color: #ffffff;
+  border-radius: 16px;
+  max-width: 1200px;      /* nearly full width on large screens */
+  width: 100%;
+  padding: 200px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Image container: keeps image separate for layout control */
+.coming-image {
+  flex: 0 0 220px;       /* fixed-ish column on wide screens */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* logo styling */
+.logo2 {
+  width: 250px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.35);
+  background-color: wheat;
+}
+
+/* Text content area */
+.coming-content {
+  flex: 1 1 auto;
+  text-align: left;
+}
+
+/* Title + text */
+.coming-title {
+  font-size: 36px;
+  color: #f7d7a0;
+  margin: 0 0 12px 0;
+  line-height: 1.05;
+}
+
+.coming-text {
+  font-size: 18px;
+  color: rgba(255,255,255,0.95);
+  line-height: 1.7;
+  margin: 0;
+  max-width: 900px;
+}
+
+/* Responsive behavior: stack on smaller screens */
+@media (max-width: 820px) {
+  .coming-card {
+    flex-direction: column;
+    padding: 36px 20px;
+    gap: 50px;
+    text-align: center;
+  }
+
+  .coming-image {
+    flex: 0 0 auto;
+  }
+
+  .coming-content {
+    text-align: center;
+  }
+
+  .coming-title {
+    font-size: 32px;
+  }
+
+  .coming-text {
+    font-size: 16px;
+  }
+}
