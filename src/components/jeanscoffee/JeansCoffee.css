@@ -1,0 +1,42 @@
+.jeans-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+
+.jeans-text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+.image-placeholder img{
+  width: 470px;
+  height: 270px;
+  border-radius: 10px;
+}
+
+.image-placeholder {
+  background-color: #e6d5c3;
+  height: 300px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4a2c2a;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .jeans-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .image-placeholder {
+    height: 200px;
+  }
+}

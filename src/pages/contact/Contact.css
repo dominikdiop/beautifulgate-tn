@@ -1,0 +1,102 @@
+.newsletter {
+  color: white;
+  text-align: center;
+  padding: 60px 0;
+}
+
+.newsletter-content {
+  color: #4a2c2a;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.newsletter h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 10px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.newsletter-form .btn {
+  background-color: #c7a17a;
+  color: white;
+  padding: 15px 30px;
+}
+
+.newsletter-form .btn:hover {
+  background-color: #b8916a;
+}
+
+@media (max-width: 768px) {
+  .newsletter-form {
+    flex-direction: column;
+  }
+  
+  .newsletter h2 {
+    font-size: 1.8rem;
+  }
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  background: white;
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info h2 {
+  color: #4a2c2a;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.contact-info h3 {
+  color: #c7a17a;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.contact-message h3 {
+  color: #4a2c2a;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.contact-message p {
+  color: #666;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.address {
+  margin-top: 20px;
+  font-style: italic;
+  color: #777;
+}
+
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 30px;
+  }
+}

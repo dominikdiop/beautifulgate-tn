@@ -1,0 +1,47 @@
+.header {
+ background-color: #e8ddcf;
+padding: 1rem 2rem;
+box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+img{
+  width: 18rem;
+  height: auto;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+color: #414a37;
+font-weight: 600;
+letter-spacing: 0.03em;
+transition: color 0.18s ease, transform 0.18s ease;
+}
+
+.nav-links a:hover {
+  color: #c7a17a;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .nav-links {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

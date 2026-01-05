@@ -1,0 +1,39 @@
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.item-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.item-card:hover {
+  transform: translateY(-10px);
+}
+
+.item-card h3 {
+  color: #4a2c2a;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+}
+
+.item-card p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.order-btn {
+  background-color: #c7a17a;
+  color: white;
+}
+
+.order-btn:hover {
+  background-color: #b8916a;
+}
